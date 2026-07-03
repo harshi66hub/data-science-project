@@ -1,4 +1,4 @@
-# data-science-project
+# data-science-project-1
 # Jumia Web Scraping Data Science Project
 
 ## -Project Overview
